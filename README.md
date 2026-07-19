@@ -4,6 +4,10 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.1.2-green.svg)
 ![License](https://img.shields.io/badge/License-GNU%20GPL-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg)
+![Status](https://img.shields.io/badge/Status-Beta%20%2F%20Em%20testes-yellow.svg)
+
+> [!WARNING]
+> **Em fase de testes (beta).** Nem todos os módulos e opções estão estáveis ou funcionando corretamente ainda. Use por sua conta e risco.
 
 Um cliente hackeado para Minecraft, construído em Rust, que utiliza JNI (Java Native Interface) para integração perfeita com o ambiente de execução Java do Minecraft. O DarkClient oferece uma arquitetura robusta para o desenvolvimento de modificações de jogos através da injeção dinâmica de bibliotecas.
 
